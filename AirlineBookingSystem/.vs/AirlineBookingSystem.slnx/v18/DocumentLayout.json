@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AF0FA911-AD30-0E1F-C0E8-4EBFC93F48C5}|AirlineBookingSystem.Flights.Infrastructure\\AirlineBookingSystem.Flights.Infrastructure.csproj|c:\\temp\\dotnet10-microservices-with-rabbitmq-masstransit\\airlinebookingsystem\\airlinebookingsystem.flights.infrastructure\\repositories\\flightrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF0FA911-AD30-0E1F-C0E8-4EBFC93F48C5}|AirlineBookingSystem.Flights.Infrastructure\\AirlineBookingSystem.Flights.Infrastructure.csproj|solutionrelative:airlinebookingsystem.flights.infrastructure\\repositories\\flightrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4DF3D2A4-CE46-5870-FE4B-7DE1D2DF2533}|AirlineBookingSystem.Payments[.Infrastructure\\AirlineBookingSystem.Payments.Infrastructure.csproj|c:\\temp\\dotnet10-microservices-with-rabbitmq-masstransit\\airlinebookingsystem\\airlinebookingsystem.payments[.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DF3D2A4-CE46-5870-FE4B-7DE1D2DF2533}|AirlineBookingSystem.Payments[.Infrastructure\\AirlineBookingSystem.Payments.Infrastructure.csproj|solutionrelative:airlinebookingsystem.payments[.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF0FA911-AD30-0E1F-C0E8-4EBFC93F48C5}|AirlineBookingSystem.Flights.Infrastructure\\AirlineBookingSystem.Flights.Infrastructure.csproj|c:\\temp\\dotnet10-microservices-with-rabbitmq-masstransit\\airlinebookingsystem\\airlinebookingsystem.flights.infrastructure\\data\\iflightcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF0FA911-AD30-0E1F-C0E8-4EBFC93F48C5}|AirlineBookingSystem.Flights.Infrastructure\\AirlineBookingSystem.Flights.Infrastructure.csproj|solutionrelative:airlinebookingsystem.flights.infrastructure\\data\\iflightcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF0FA911-AD30-0E1F-C0E8-4EBFC93F48C5}|AirlineBookingSystem.Flights.Infrastructure\\AirlineBookingSystem.Flights.Infrastructure.csproj|c:\\temp\\dotnet10-microservices-with-rabbitmq-masstransit\\airlinebookingsystem\\airlinebookingsystem.flights.infrastructure\\data\\flightcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF0FA911-AD30-0E1F-C0E8-4EBFC93F48C5}|AirlineBookingSystem.Flights.Infrastructure\\AirlineBookingSystem.Flights.Infrastructure.csproj|solutionrelative:airlinebookingsystem.flights.infrastructure\\data\\flightcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AC6C9F27-8482-0027-644C-2FD38FA04571}|AirlineBookingSystem.Payments.Api\\AirlineBookingSystem.Payments.Api.csproj|c:\\temp\\dotnet10-microservices-with-rabbitmq-masstransit\\airlinebookingsystem\\airlinebookingsystem.payments.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC6C9F27-8482-0027-644C-2FD38FA04571}|AirlineBookingSystem.Payments.Api\\AirlineBookingSystem.Payments.Api.csproj|solutionrelative:airlinebookingsystem.payments.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -39,40 +35,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "FlightRepository.cs",
-              "DocumentMoniker": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Flights.Infrastructure\\Repositories\\FlightRepository.cs",
-              "RelativeDocumentMoniker": "AirlineBookingSystem.Flights.Infrastructure\\Repositories\\FlightRepository.cs",
-              "ToolTip": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Flights.Infrastructure\\Repositories\\FlightRepository.cs",
-              "RelativeToolTip": "AirlineBookingSystem.Flights.Infrastructure\\Repositories\\FlightRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Payments[.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "AirlineBookingSystem.Payments[.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Payments[.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "AirlineBookingSystem.Payments[.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T19:01:16.84Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FlightContext.cs",
-              "DocumentMoniker": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Flights.Infrastructure\\Data\\FlightContext.cs",
-              "RelativeDocumentMoniker": "AirlineBookingSystem.Flights.Infrastructure\\Data\\FlightContext.cs",
-              "ToolTip": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Flights.Infrastructure\\Data\\FlightContext.cs",
-              "RelativeToolTip": "AirlineBookingSystem.Flights.Infrastructure\\Data\\FlightContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T18:55:30.574Z",
+              "WhenOpened": "2026-07-25T01:42:18.388Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "IFlightContext.cs",
-              "DocumentMoniker": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Flights.Infrastructure\\Data\\IFlightContext.cs",
-              "RelativeDocumentMoniker": "AirlineBookingSystem.Flights.Infrastructure\\Data\\IFlightContext.cs",
-              "ToolTip": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Flights.Infrastructure\\Data\\IFlightContext.cs",
-              "RelativeToolTip": "AirlineBookingSystem.Flights.Infrastructure\\Data\\IFlightContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Payments.Api\\Program.cs",
+              "RelativeDocumentMoniker": "AirlineBookingSystem.Payments.Api\\Program.cs",
+              "ToolTip": "C:\\TEMP\\dotnet10-microservices-with-rabbitMQ-MassTransit\\AirlineBookingSystem\\AirlineBookingSystem.Payments.Api\\Program.cs",
+              "RelativeToolTip": "AirlineBookingSystem.Payments.Api\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADYAAABeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T18:54:34.253Z",
+              "WhenOpened": "2026-07-25T01:40:33.633Z",
               "EditorCaption": ""
             }
           ]

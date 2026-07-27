@@ -4,7 +4,9 @@ using AirlineBookingSystem.Bookings.Core.Repositories;
 using AirlineBookingSystem.Bookings.Infrastructure.Repositories;
 using AirlineBookingSystem.BuildingBlocks.Common;
 using MassTransit;
+using Microsoft.AspNetCore.Hosting.Builder;
 using Microsoft.Data.SqlClient;
+using StackExchange.Redis;
 using System.Data;
 using System.Reflection;
 
@@ -36,6 +38,11 @@ builder.Services.AddMassTransit(config =>
     });
 });
 
+//Redis
+var redisConfiguration = builder.Configuration["CacheSettings:ConnectionString"];
+var redis = ConnectionMultiplexer.Connect(redisConfiguration);
+builder.Services.AddSingleton<IConnectionMultiplexer>(redis);
+
 //Register MediatR
 var assemblies = new Assembly[]
 {
@@ -44,10 +51,6 @@ var assemblies = new Assembly[]
     typeof(GetBookingHandler).Assembly
 };
 builder.Services.AddMediatR(cfg => cfg.RegisterServicesFromAssemblies(assemblies));
-
-//Add sql connection
-builder.Services.AddScoped<IDbConnection>(sp =>
-    new SqlConnection(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi

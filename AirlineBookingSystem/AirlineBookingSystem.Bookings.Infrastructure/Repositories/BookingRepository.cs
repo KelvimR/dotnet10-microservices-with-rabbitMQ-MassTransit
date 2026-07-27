@@ -1,31 +1,32 @@
 ﻿using AirlineBookingSystem.Bookings.Core.Entities;
 using AirlineBookingSystem.Bookings.Core.Repositories;
 using Dapper;
+using Newtonsoft.Json;
+using StackExchange.Redis;
 using System.Data;
+using System.Text.Json.Serialization;
 
 namespace AirlineBookingSystem.Bookings.Infrastructure.Repositories;
 
 public class BookingRepository : IBookingRepository
 {
-    private readonly IDbConnection _dbConnection;
+    private readonly IDatabase _redisDataBase;
+    private const string RedisKeyPrefix = "booking_";
 
-    public BookingRepository(IDbConnection dbConnection)
+    public BookingRepository(IConnectionMultiplexer redisConnection)
     {
-        _dbConnection = dbConnection;
+        _redisDataBase = redisConnection.GetDatabase();
     }
 
     public async Task AddBookingAsync(Booking booking)
     {
-        const string sql = @"
-            INSERT INTO Bookings (Id, FlightId, PassengerName, SeatNumber, BookingDate)
-            VALUES (@Id, @FlightId, @PassengerName, @SeatNumber, @BookingDate)";
-
-        await _dbConnection.ExecuteAsync(sql, booking);
+       var data = JsonConvert.SerializeObject(booking);
+        await _redisDataBase.StringSetAsync($"{RedisKeyPrefix}{booking.Id}", data);
     }
 
     public async Task<Booking> GetBookingByIdAsync(Guid id)
     {
-        const string sql = "SELECT * FROM Bookings WHERE Id = @Id";
-        return await _dbConnection.QuerySingleOrDefaultAsync<Booking>(sql, new { Id = id });
+        var data = await _redisDataBase.StringGetAsync($"{ RedisKeyPrefix}{id}");
+        return string.IsNullOrEmpty(data) ? null : JsonConvert.DeserializeObject<Booking>(data);
     }
 }

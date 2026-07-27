@@ -5,6 +5,7 @@ using AirlineBookingSystem.Payments.Application.Handlers;
 using AirlineBookingSystem.Payments.Core.Repositories;
 using AirlineBookingSystem.Payments_.Infrastructure.Repositories;
 using MassTransit;
+using Npgsql;
 using System.Data;
 using System.Data.SqlClient;
 using System.Reflection;
@@ -51,7 +52,7 @@ public partial class Program
 
         //Add sql connection
         builder.Services.AddScoped<IDbConnection>(sp =>
-            new SqlConnection(builder.Configuration.GetConnectionString("DefaultConnection")));
+            new NpgsqlConnection(builder.Configuration.GetConnectionString("PostgresConnection")));
 
         builder.Services.AddControllers();
         // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
